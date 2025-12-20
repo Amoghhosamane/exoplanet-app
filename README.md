@@ -1,68 +1,108 @@
 Exoplanet Explorer – Hackathon Project
+=====================================
 
-This project was developed as part of a NASA-themed hackathon with the aim of exploring and analyzing exoplanet data using machine learning and a web-based interface. The application is designed to make complex astronomical datasets easier to understand through data processing, model predictions, and visual analysis.
+This project was developed as part of a NASA-themed hackathon to explore and
+analyze exoplanet data using machine learning and a web-based application.
+The goal is to make complex astronomical datasets easier to understand through
+data processing, prediction, and visualization.
+
+--------------------------------------------------
 
 Project Description
+-------------------
 
-The Exoplanet Explorer is a full-stack application that allows users to work with exoplanet datasets and gain insights using machine learning models. The backend handles data preprocessing, model training, prediction, and explainability, while the frontend provides a simple interface to interact with the system.
+Exoplanet Explorer is a full-stack application that allows users to work with
+exoplanet datasets and gain insights using machine learning models. The backend
+handles data preprocessing, model training, prediction, and explainability,
+while the frontend provides a simple interface for interaction.
 
-The focus of the project is not only on prediction accuracy, but also on understanding model behavior using explainability techniques.
+The project focuses not only on prediction accuracy but also on understanding
+how the model arrives at its predictions.
+
+--------------------------------------------------
 
 Key Features
+------------
 
-Processing and analysis of exoplanet datasets
+- Exoplanet data processing and analysis
+- Machine learning-based predictions
+- Model explainability using feature importance
+- Data visualization for interpretation
+- REST API-based backend architecture
 
-Machine learning models built using classical and gradient boosting techniques
-
-Explainable predictions using feature importance analysis
-
-Data visualization for better interpretation
-
-REST API for communication between frontend and backend
+--------------------------------------------------
 
 Machine Learning Details
+------------------------
 
-Data cleaning and preprocessing using Pandas and NumPy
+- Data preprocessing using Pandas and NumPy
+- Model development using Scikit-learn and LightGBM
+- Model saving and loading using Joblib
+- Model interpretability using SHAP
+- Visualization using Matplotlib and Seaborn
 
-Model development using Scikit-learn and LightGBM
-
-Model persistence using Joblib
-
-Model interpretability using SHAP
-
-Visualization using Matplotlib and Seaborn
+--------------------------------------------------
 
 Technology Stack
-Backend
+----------------
 
-Flask
+Backend:
+- Flask
+- Flask-CORS
+- Pandas
+- NumPy
+- Scikit-learn
+- LightGBM
+- SHAP
+- Joblib
+- Matplotlib
+- Seaborn
+- Gunicorn
 
-Flask-CORS
+Frontend:
+- React
+- JavaScript
+- HTML
+- CSS
 
-Pandas
+--------------------------------------------------
 
-NumPy
+Project Structure
+-----------------
 
-Scikit-learn
+exoplanet-app/
+├── backend/      Flask API, ML models, data processing
+├── frontend/     React-based user interface
+└── README.md     Project documentation
 
-LightGBM
+--------------------------------------------------
 
-SHAP
+How to Run the Project
+---------------------
 
-Joblib
+Backend:
+cd backend
+pip install -r requirements.txt
+python app.py
 
-Matplotlib
+Frontend:
+cd frontend
+npm install
+npm start
 
-Seaborn
+--------------------------------------------------
 
-Gunicorn
+Purpose of the Project
+----------------------
 
-Frontend
+This project was built as a hackathon solution with a focus on learning and
+practical implementation. It demonstrates how machine learning and web
+technologies can be applied to space science datasets with an emphasis on
+clarity and interpretability.
 
-React
+--------------------------------------------------
 
-JavaScript
+Author
+------
 
-HTML
-
-CSS
+Amogh Hosamane
